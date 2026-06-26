@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-arctic:    #F1F6F4;
+  --color-mint:      #D9E8E2;
+  --color-forsythia: #FFC801;
+  --color-saffron:   #FF9932;
+  --color-teal:      #114C5A;
+  --color-noir:      #172B36;
+  --font-display: 'JetBrains Mono', monospace;
+  --font-body:    'Inter', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  :root{
+  --bg:#050505;
+  --bg-card:#0b0f14;
+  --text-main:#eaffea;
+  --text-muted:#8fd39b;
+  --accent:#00ff66;
+  --accent-2:#ffd000;
+  --border:#113322;
+}
+}
+
+body { background: var(--bg); color: var(--text-main); font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: 'JetBrains Mono', monospace; }
+html { scroll-behavior: smooth; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+body{
+overflow-x:hidden;
+cursor:none;
+background:#030303;
+}
+
+canvas{
+pointer-events:none;
+}
+
+::selection{
+background:#3cff7c;
+color:black;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:2rem;
+position:relative;
+z-index:10;
+}
+
+.hero h1{
+font-size:clamp(4rem,10vw,8rem);
+font-weight:900;
+line-height:.9;
+color:white;
+text-shadow:0 0 30px rgba(60,255,124,.5);
+margin:20px 0;
+}
+
+.hero p:first-child{
+color:#3cff7c;
+font-weight:700;
+letter-spacing:4px;
+font-size:.85rem;
+margin-bottom:1rem;
+}
+
+.hero p:last-of-type{
+max-width:700px;
+color:#bfbfbf;
+font-size:1.2rem;
+line-height:1.8;
+margin-bottom:2rem;
+}
+
+.hero button{
+padding:18px 40px;
+background:#3cff7c;
+color:#000;
+font-size:1rem;
+font-weight:700;
+border:none;
+border-radius:999px;
+cursor:pointer;
+transition:.25s;
+box-shadow:0 0 25px rgba(60,255,124,.4);
+}
+
+.hero button:hover{
+transform:translateY(-4px) scale(1.05);
+box-shadow:0 0 40px rgba(60,255,124,.7);
+}
+
+html,
+body{
+  background:#020202;
+  overflow-x:hidden;
+}
+
+body{
+  background:
+    radial-gradient(circle at top,#072d14 0%,#020202 45%,#000 100%);
+  color:white;
+}
+
+main{
+  background:transparent;
+}
+
+section{
+  position:relative;
+  background:transparent !important;
+}
+
+*{
+  scroll-behavior:smooth;
+}
